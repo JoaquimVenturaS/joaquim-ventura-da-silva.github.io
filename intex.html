@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Joaquim Ventura da Silva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">Alternar Tema Escuro/Claro</button>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h1>Joaquim Ventura da Silva</h1>
+            <h2>Senior Mobile Developer</h2>
+            <p>Olá! Tenho 29 anos, moro em Caxias do Sul (RS) e sou apaixonado por tecnologia. Tenho mais de 6 anos de experiência desenvolvendo soluções robustas utilizando Android Nativo (Kotlin/Compose), iOS (Swift), React Native e Flutter. Atualmente, faço parte da equipe da Segware.</p>
+            <p>Fora do mundo dos códigos, dedico meu tempo à musculação, acompanho as novidades de hardware e sou entusiasta do motociclismo.</p>
+        </section>
+
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+            <ul>
+                <li>
+                    <strong>Graduação em Engenharia de Software</strong><br>
+                    Em andamento. Foco em arquitetura de sistemas, desenvolvimento ágil e engenharia de requisitos.
+                </li>
+            </ul>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfólio e Projetos</h2>
+            <div class="projetos-grid">
+                <div class="projeto-card">
+                    <h3>Barber App</h3>
+                    <p>Aplicativo mobile desenvolvido para o setor de barbearias e cuidados pessoais. Construído com <strong>React Native</strong> e <strong>Supabase</strong> no backend, além de integrações de animações complexas nas telas de carregamento.</p>
+                </div>
+                <div class="projeto-card">
+                    <h3>Segware & Experiência Anterior</h3>
+                    <p>Atuação no desenvolvimento e manutenção de aplicações mobile escaláveis de alta performance, passando por integrações de APIs complexas e publicação nas lojas (App Store e Google Play).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Gostou do meu trabalho? Envie uma mensagem!</p>
+            
+            <form id="form-contato">
+                <div class="input-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="input-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                </div>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
